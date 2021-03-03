@@ -4,7 +4,8 @@
 |    1    	| 02/02/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-02-02-2021 	|
 |    2    	| 09/02/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-09-02-2021 	|
 |    3    	| 16/02/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-16-02-2021 	|
-|    4    	| 23/02/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-día-23-02-2021 	        |
+|    4    	| 23/02/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-23-02-2021 	|
 |    5    	| 27/02/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-27-02-2021	|
 |    6    	| 28/02/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-28-02-2021	|
 |    7    	| 02/03/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-02-03-2021       |
+|    8    	| 03/03/2021 	| https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-03-03-2021       |
