@@ -20,3 +20,4 @@
 |    17     | 14/03/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-14-03-2021)   |
 |    18     | 15/03/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-15-03-2021)   |
 |    19     | 16/03/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-16-03-2021)   |
+|    20     | 16/03/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-16-03-2021---2)   |
