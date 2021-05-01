@@ -36,3 +36,4 @@
 |    33     | 26/04/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-26-04-2021-reuni%C3%B3n-2)   |
 |    34     | 27/04/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-27-04-2021)   |
 |    35     | 30/04/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-30-04-2021)   |
+|    36     | 01/05/2021    | [Enlace al acta](https://github.com/Arquisoft/radarin_es4a/wiki/Acta-d%C3%ADa-01-05-2021)   |
