@@ -1,4 +1,5 @@
 Participantes de la reunión:
+
  - Rubén Pardiño Iglesias
  - Victor Suárez Sierra
  - Miguel Menéndez Rodríguez
@@ -7,4 +8,4 @@ Participantes de la reunión:
  - Fabio Cuartas Puente
  - Israel Méndez Rodríguez
 
-Tenemos que prestar atención al tema de la cercanía a la hora de ver los amigos, la funcionalidades extra asociada a botones e integrar la base de datos con la aplicación.
+En esta reunión hemos acordado que tenemos que prestar más atención al tema de la cercanía a la hora de ver los amigos, las funcionalidades extra asociadas a botones e integrar la base de datos con la aplicación.
