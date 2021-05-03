@@ -8,4 +8,4 @@ Participantes de la reunión:
 * Fabio Cuartas Puente
 * Israel Méndez Rodríguez
 
-Se realizó parte de la vista de administrador (listar amigos) y se comentaron las cosas que se fueron mejorando. También se tomaron decisiones de diseño y funcionales respecto al mapa y las notificaciones.
+En esta reunión se realizó parte de la vista de administrador (listar amigos) y se comentaron las cosas que se fueron mejorando. También se tomaron decisiones de diseño y funcionales respecto al mapa y las notificaciones.
